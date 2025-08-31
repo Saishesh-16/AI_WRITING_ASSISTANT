@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Writing Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Writing Assistant</h1>
+        
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <div class="prompt-container">
+                    <textarea id="promptInput" placeholder="Enter your writing prompt here..."></textarea>
+                    <div class="button-group">
+                        <button id="generateBtn" class="primary-btn">Generate</button>
+                        <button id="clearBtn" class="secondary-btn">Clear</button>
+                        <button id="stopBtn" class="secondary-btn" disabled>Stop</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="output-container">
+                    <div class="output-header">
+                        <h3>Generated Content</h3>
+                        <div class="output-actions">
+                            <button id="copyBtn" class="icon-btn" title="Copy to clipboard">
+                                <span>📋</span>
+                            </button>
+                            <button id="downloadBtn" class="icon-btn" title="Download as text">
+                                <span>⬇️</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div id="output" class="output-text"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>Writing Styles</h3>
+                <select id="styleSelect">
+                    <option value="research">Research Paper</option>
+                    <option value="literature-review">Literature Review</option>
+                    <option value="case-study">Case Study</option>
+                    <option value="thesis">Thesis/Dissertation</option>
+                    <option value="academic-essay">Academic Essay</option>
+                    <option value="technical">Technical Report</option>
+                </select>
+            </div>
+            <div class="feature-card">
+                <h3>Length</h3>
+                <select id="lengthSelect">
+                    <option value="short">Short (500-1000 words)</option>
+                    <option value="medium">Medium (1000-2000 words)</option>
+                    <option value="long">Long (2000+ words)</option>
+                </select>
+            </div>
+            <div class="feature-card">
+                <h3>Tone</h3>
+                <select id="toneSelect">
+                    <option value="formal">Formal Academic</option>
+                    <option value="critical">Critical Analysis</option>
+                    <option value="descriptive">Descriptive</option>
+                    <option value="argumentative">Argumentative</option>
+                    <option value="analytical">Analytical</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="academic-tools">
+            <div class="tool-card">
+                <h3>Citation Tools</h3>
+                <div class="tool-options">
+                    <select id="citationStyle">
+                        <option value="apa">APA</option>
+                        <option value="mla">MLA</option>
+                        <option value="chicago">Chicago</option>
+                        <option value="harvard">Harvard</option>
+                        <option value="ieee">IEEE</option>
+                    </select>
+                    <button id="generateCitation" class="secondary-btn">Generate Citation</button>
+                </div>
+            </div>
+            <div class="tool-card">
+                <h3>Writing Assistant</h3>
+                <div class="tool-options">
+                    <button id="checkGrammar" class="secondary-btn">Check Grammar</button>
+                    <button id="enhanceVocabulary" class="secondary-btn">Enhance Vocabulary</button>
+                    <button id="generateAbstract" class="secondary-btn">Generate Abstract</button>
+                </div>
+            </div>
+            <div class="tool-card">
+                <h3>Research Tools</h3>
+                <div class="tool-options">
+                    <button id="generateThesis" class="secondary-btn">Generate Thesis Statement</button>
+                    <button id="checkPlagiarism" class="secondary-btn">Check Plagiarism</button>
+                    <button id="suggestReferences" class="secondary-btn">Suggest References</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="template-section">
+            <h3>Academic Templates</h3>
+            <div class="template-grid">
+                <div class="template-card" data-template="research-paper">
+                    <h4>Research Paper</h4>
+                    <p>Standard research paper structure with abstract, introduction, methodology, results, and conclusion.</p>
+                </div>
+                <div class="template-card" data-template="literature-review">
+                    <h4>Literature Review</h4>
+                    <p>Comprehensive literature review template with thematic organization.</p>
+                </div>
+                <div class="template-card" data-template="case-study">
+                    <h4>Case Study</h4>
+                    <p>Case study template with background, analysis, and recommendations.</p>
+                </div>
+                <div class="template-card" data-template="thesis">
+                    <h4>Thesis/Dissertation</h4>
+                    <p>Complete thesis structure with all required sections.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="history-section">
+            <div class="history-header">
+                <h3>History</h3>
+                <button id="clearHistoryBtn" class="secondary-btn">Clear History</button>
+            </div>
+            <div id="historyList" class="history-list"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
